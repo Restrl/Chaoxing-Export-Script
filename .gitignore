@@ -1,0 +1,15 @@
+# 忽略 VS Code 个人配置
+.vscode/
+
+# 忽略系统生成的垃圾文件
+Desktop.ini
+Thumbs.db
+.DS_Store
+
+# 如果以后你用了 Node.js 下载依赖 (node_modules)，这个绝对不能传
+node_modules/
+package-lock.json
+
+# 忽略临时的构建文件
+dist/
+tmp/
